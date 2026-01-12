@@ -1,0 +1,3 @@
+cn.admin.boot.framework.mq.redis.config.AdminRedisMQProducerAutoConfiguration
+cn.admin.boot.framework.mq.redis.config.AdminRedisMQConsumerAutoConfiguration
+cn.admin.boot.framework.mq.rabbitmq.config.AdminRabbitMQAutoConfiguration

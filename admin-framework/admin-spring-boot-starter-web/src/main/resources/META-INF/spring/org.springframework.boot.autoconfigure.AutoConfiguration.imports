@@ -1,0 +1,6 @@
+cn.admin.boot.framework.apilog.config.AdminApiLogAutoConfiguration
+cn.admin.boot.framework.jackson.config.AdminJacksonAutoConfiguration
+cn.admin.boot.framework.swagger.config.AdminSwaggerAutoConfiguration
+cn.admin.boot.framework.web.config.AdminWebAutoConfiguration
+cn.admin.boot.framework.xss.config.AdminXssAutoConfiguration
+cn.admin.boot.framework.banner.config.AdminBannerAutoConfiguration

@@ -1,0 +1,2 @@
+cn.admin.boot.framework.tracer.config.AdminTracerAutoConfiguration
+cn.admin.boot.framework.tracer.config.AdminMetricsAutoConfiguration

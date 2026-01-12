@@ -1,0 +1,2 @@
+cn.admin.boot.framework.quartz.config.AdminQuartzAutoConfiguration
+cn.admin.boot.framework.quartz.config.AdminAsyncAutoConfiguration

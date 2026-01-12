@@ -1,0 +1,4 @@
+cn.admin.boot.framework.idempotent.config.AdminIdempotentConfiguration
+cn.admin.boot.framework.lock4j.config.AdminLock4jConfiguration
+cn.admin.boot.framework.ratelimiter.config.AdminRateLimiterConfiguration
+cn.admin.boot.framework.signature.config.AdminApiSignatureAutoConfiguration

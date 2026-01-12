@@ -1,0 +1,2 @@
+cn.admin.boot.framework.redis.config.AdminRedisAutoConfiguration
+cn.admin.boot.framework.redis.config.AdminCacheAutoConfiguration
